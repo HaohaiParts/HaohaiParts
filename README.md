@@ -22,6 +22,7 @@ Every BOM quotation separates [three explicit quality grades](https://haohaipart
 
 - **Exporter Entity**: Jinan Haohai Auto Parts Co., Ltd. ([4-in-1 Statutory Verification](https://haohaiparts.com/about))
 - **Registered Capital**: RMB 6,000,000 (Direct Import & Export License, Anti-BEC Bank of China Beneficiary Account ending `**** 2773`)
-- **RFQ Desk**: `haohaiparts@gmail.com` · WhatsApp `+86 151 6886 8161`
+- **RFQ Desk**: `export@haohaiparts.com` · WhatsApp `+86 151 6886 8161`
+- **Official YouTube**: [https://www.youtube.com/@HaohaiParts](https://www.youtube.com/@HaohaiParts)
 
 *Disclaimer: HaohaiParts is an independent aftermarket export consolidator. All OEM brand names and part numbers are used strictly for fitment and cross-reference identification.*
